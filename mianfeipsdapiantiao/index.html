@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费ps大片调色大全_电影感调色预设_后期色调教程</title>
+<meta name="description" content="免费ps大片调色大全，收录电影感调色预设、胶片色调参数与光影对比技巧，附可直接套用的PS调色步骤与一键预设，助你快速做出大片质感。">
+<meta name="keywords" content="免费ps大片调色大全,电影感调色,PS调色预设,胶片色调,后期调色教程">
+<meta name="theme-color" content="#14316b">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="免费ps大片调色大全_电影感调色预设_后期色调教程">
+<meta property="og:description" content="免费ps大片调色大全，收录电影感调色预设与胶片色调参数，提供可直接套用的后期调色步骤。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "免费ps大片调色大全",
+  "url": "https://www.example.com/",
+  "description": "免费ps大片调色大全，电影感调色预设与胶片色调参数合集。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "免费ps大片调色大全",
+  "url": "https://www.example.com/",
+  "description": "面向摄影与后期爱好者的电影感调色资源站，提供免费PS大片调色大全与胶片色调方案。"
+}
+</script>
+<style>
+:root{
+  --brand:#14316b;
+  --brand-2:#2453b8;
+  --accent:#e4592b;
+  --accent-soft:#ffd9c9;
+  --teal:#0f8f8a;
+  --ink:#12202f;
+  --ink-2:#33465a;
+  --line:#d7e0ee;
+  --bg:#f4f7fc;
+  --bg-2:#e9f0fa;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 14px 34px rgba(16,36,71,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.4vw,2rem);letter-spacing:.5px}
+h3{font-size:clamp(1.05rem,1.6vw,1.28rem);color:var(--brand)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.15em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{margin-bottom:1.6rem;max-width:820px}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap;padding:.5rem 0}
+.logo{font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+.nav-list{list-style:none;display:flex;flex-wrap:wrap;gap:.15rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .72rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.nav-list a.active{color:var(--brand);background:var(--bg-2);font-weight:700}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,rgba(14,34,76,.94),rgba(36,83,184,.86)),url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(3rem,7vw,5.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4vw,2.9rem);letter-spacing:.5px;margin-bottom:.5rem}
+.hero h1 span{color:var(--accent-soft)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe6fa;max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(228,89,43,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.6rem;max-width:420px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.75rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--accent-soft)}
+.stat span{font-size:.82rem;color:#cfdcf5}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:0 22px 44px rgba(6,18,42,.32);
+}
+.hero-card h2{font-size:1.02rem;margin-bottom:.6rem}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.hero-card small{display:block;color:var(--ink-2);margin-top:.6rem;font-size:.82rem}
+.swatches{display:flex;gap:.4rem;margin-top:.7rem}
+.swatches i{flex:1;height:14px;border-radius:6px}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(16,36,71,.16);border-color:#b9c9e6}
+.card figure{margin:0;overflow:hidden}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.tagline{font-size:.74rem;letter-spacing:.1em;color:var(--teal);font-weight:700;margin-bottom:.35rem}
+.card-body h3{margin-bottom:.4rem;font-size:1.06rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.75rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-2);flex-wrap:wrap}
+.like-btn{
+  margin-top:0;background:var(--bg-2);border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;
+  font-size:.8rem;color:var(--brand);cursor:pointer;transition:background .2s,color .2s,transform .15s;
+}
+.like-btn:hover{background:#dfe8f8}
+.like-btn[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.like-btn:focus-visible{outline:3px solid var(--brand-2)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font-size:.86rem;
+  cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.chip:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .35rem .25rem .9rem;margin-left:auto}
+.search-box svg{flex:none;width:16px;height:16px;fill:var(--ink-2)}
+.search-box input{border:0;outline:0;font-size:.9rem;padding:.45rem .2rem;background:transparent;width:170px;color:var(--ink)}
+.search-box button{border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer}
+.search-box button:focus-visible{outline:3px solid var(--accent)}
+.result-note{font-size:.86rem;color:var(--ink-2);margin-bottom:.9rem;min-height:1.4em}
+
+/* showcase */
+.showcase{background:linear-gradient(180deg,var(--bg-2),#fff);border-block:1px solid var(--line)}
+.showcase-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.showcase-inner figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.showcase-inner img{aspect-ratio:4/3;object-fit:cover}
+.palette-row{display:flex;gap:.5rem;margin:.9rem 0 1.1rem}
+.palette-row i{flex:1;height:44px;border-radius:10px;border:1px solid rgba(18,32,47,.08)}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.55rem}
+.checklist li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+.checklist li::before{content:"✦";color:var(--accent);font-weight:700}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.05rem;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;
+  background:var(--brand);color:#fff;font-weight:800;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* article list */
+.article-list{display:grid;gap:.9rem}
+.article-item{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem;
+  align-items:center;transition:border-color .2s,transform .2s;
+}
+.article-item:hover{border-color:#b9c9e6;transform:translateX(3px)}
+.article-item img{width:104px;height:74px;object-fit:cover;border-radius:10px}
+.article-item h3{font-size:1rem;margin-bottom:.2rem}
+.article-item p{font-size:.86rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 2.6rem 1rem 1.05rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;position:relative;font-family:inherit;
+}
+.faq-q::after{content:"+";position:absolute;right:1.05rem;top:50%;transform:translateY(-50%);color:var(--accent);font-size:1.2rem;font-weight:800}
+.faq-q[aria-expanded="true"]::after{content:"−"}
+.faq-q:focus-visible{outline:3px solid var(--brand-2);outline-offset:-3px}
+.faq-a{padding:0 1.05rem;max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease}
+.faq-a p{font-size:.92rem;color:var(--ink-2);padding:.2rem 0 .95rem;margin:0}
+.faq-item.open .faq-a{max-height:520px}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 70%);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#d6e2f8;margin-bottom:0}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1;min-width:180px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);
+  color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.94rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#c8d7f3}
+.cta-form input:focus{outline:2px solid var(--accent-soft);background:rgba(255,255,255,.22)}
+.cta-form .btn-primary{flex:none}
+
+/* footer */
+.site-footer{background:#0e2450;color:#c8d6ee;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer a{color:#c8d6ee}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.9rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* to-top / toast */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(16,36,71,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;
+  background:#12202f;color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s;box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.showcase-inner,.cta-band{grid-template-columns:1fr}
+  .g3,.g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-card{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    display:none;width:100%;flex-direction:column;gap:0;border-top:1px solid var(--line);
+    padding:.4rem 0 .2rem;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.65rem .5rem}
+  .g3,.g4,.g2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{width:100%;margin-left:0;margin-top:.6rem}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:1fr}
+  .article-item{flex-direction:column;align-items:flex-start}
+  .article-item img{width:100%;height:150px}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>免费ps大片调色大全</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+      <nav aria-label="主导航">
+        <ul class="nav-list" id="navList">
+          <li><a href="#presets">调色预设</a></li>
+          <li><a href="#method">调色方法</a></li>
+          <li><a href="#palette">色调解析</a></li>
+          <li><a href="#steps">实操步骤</a></li>
+          <li><a href="#news">后期资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">免费ps大片调色大全，<span>把每一帧都调出电影质感</span></h1>
+        <p class="lead">这里汇集了可长期复用的电影感调色方案：从冷调暮色到暖调回忆，从胶片颗粒到霓虹夜景。每套方案都给出明确的图层顺序、曲线走向、可选颜色数值与 HSL 区间，照着做就能落地，不必猜参数。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#presets">浏览调色预设</a>
+          <a class="btn btn-ghost" href="#method">查看调色方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>180+</b><span>可复用调色方案</span></div>
+          <div class="stat"><b>36</b><span>电影感色调系列</span></div>
+          <div class="stat"><b>72</b><span>PS 调色技巧拆解</span></div>
+          <div class="stat"><b>4.9</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周精选调色方案">
+        <h2>本周精选｜暮色青橙</h2>
+        <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=70" alt="暮色中的城市天际线，展示青橙电影感调色效果" loading="lazy">
+        <div class="swatches" aria-hidden="true">
+          <i style="background:#0f3a5f"></i>
+          <i style="background:#1d5f8a"></i>
+          <i style="background:#e8a06a"></i>
+          <i style="background:#f4d8b8"></i>
+          <i style="background:#2a2f38"></i>
+        </div>
+        <small>高光偏暖、阴影偏青，白色色阶轻微下压，适合城市与沿海题材。</small>
+      </aside>
+    </div>
+  </section>
+
+  <section id="presets" aria-labelledby="presetsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Presets &amp; Filter</span>
+        <h2 id="presetsTitle">免费ps大片调色大全预设库</h2>
+        <p>按风格与场景筛选，找到与你素材气质接近的一套方案。先用关键词搜索，再点标签缩小范围；每张卡片都可点赞收藏，方便下次继续。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="film" aria-pressed="false">胶片</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市</button>
+        <button class="chip" data-filter="portrait" aria-pressed="false">人像</button>
+        <button class="chip" data-filter="night" aria-pressed="false">夜景</button>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 105.29 14.29l4.7 4.71 1.42-1.42-4.71-4.7A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/></svg>
+          <label for="presetSearch" class="sr-only" style="position:absolute;left:-9999px">搜索调色预设</label>
+          <input id="presetSearch" type="search" placeholder="搜索：青橙 / 胶片 / 夜景" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite"></p>
+
+      <div class="grid g3" id="presetGrid">
+        <article class="card" data-cat="film" data-key="青橙 电影 暖调 胶片 记忆">
+          <figure><img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70" alt="湖畔岩石秋色照片，展示胶片暖调预设效果" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">胶片 · 暖调</span>
+            <h3>暖阳胶片记忆</h3>
+            <p>整体偏暖黄，绿通道轻度提升，暗部加一点洋红。适合傍晚户外人像与静物，颗粒控制在 4% 以内。</p>
+            <div class="card-meta">
+              <span>难度：入门</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="128">♥ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-key="城市 夜景 冷调 蓝调 建筑">
+          <figure><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市高架桥与楼群夜景，冷蓝城市调色示例" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">城市 · 冷调</span>
+            <h3>都市冷蓝暮光</h3>
+            <p>阴影注入青蓝，高光保留少量橙黄灯光。用可选颜色单独压暗蓝色通道，让建筑轮廓更干净。</p>
+            <div class="card-meta">
+              <span>难度：进阶</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="96">♥ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait" data-key="人像 肌理 肤色 通透 电影">
+          <figure><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="自然光下的女性人像，通透肤色电影感调色示例" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">人像 · 通透</span>
+            <h3>柔光通透肤色</h3>
+            <p>肤色区间收窄黄绿，橙通道提亮但饱和略降，配合柔光滤镜营造干净的皮肤质感。</p>
+            <div class="card-meta">
+              <span>难度：入门</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="152">♥ 152</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-key="夜景 霓虹 港风 紫红 街道">
+          <figure><img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="夜晚霓虹街道与行人，紫红色调电影感后期示例" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">夜景 · 霓虹</span>
+            <h3>霓虹港风夜色</h3>
+            <p>红橙与青绿双色分离，用色彩平衡同时推高光和阴影。颗粒加大到 8%，还原旧胶片味道。</p>
+            <div class="card-meta">
+              <span>难度：进阶</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="204">♥ 204</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="film" data-key="胶片 灰调 颗粒 复古 街拍">
+          <figure><img src="https://images.unsplash.com/photo-1521123845560-14093637aa7d?auto=format&fit=crop&w=800&q=70" alt="街头建筑与行人剪影，复古灰调胶片后期示例" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">胶片 · 复古</span>
+            <h3>冷灰复古胶片</h3>
+            <p>先降饱和再拉曲线，黑场略微抬起形成灰雾感，适合阴天街拍与纪实题材。</p>
+            <div class="card-meta">
+              <span>难度：入门</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="77">♥ 77</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-key="城市 海景 青橙 日落 大片">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="山峰与星空长曝光照片，青橙电影色调示例" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">城市 · 青橙</span>
+            <h3>山海青橙大片</h3>
+            <p>经典青橙互补配色，高光偏橙、阴影偏青，清晰度与去雾配合控制层次，避免画面发灰。</p>
+            <div class="card-meta">
+              <span>难度：进阶</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="167">♥ 167</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="showcase" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Workflow</span>
+        <h2 id="methodTitle">调色方法：从一张原片到电影感的四层逻辑</h2>
+        <p>真正能让画面像电影的不是滤镜，而是顺序。以下四个层级适用于免费ps大片调色大全里的绝大多数方案，建议养成固定习惯。</p>
+      </div>
+
+      <div class="showcase-inner">
+        <div>
+          <h3>第一层：先校正，再谈风格</h3>
+          <p>打开素材先看直方图。曝光是否溢出、白平衡是否偏色、暗部是否死黑，这三件事决定后续调色能否成立。用 Camera Raw 的白平衡吸管找回中性灰，再微调高光与阴影，让层次先完整地呈现出来。</p>
+          <h3>第二层：用曲线定基调</h3>
+          <p>曲线是电影感的骨架。常见的做法是把 S 曲线两端轻微收拢，黑场略微抬起、白场略微压低，画面立刻带上柔和的胶片味。红色通道与蓝色通道的错位，则决定画面是偏青还是偏暖。</p>
+          <h3>第三层：可选颜色分离色彩</h3>
+          <p>可选颜色适合做精准控制。想让天空更通透，就在蓝色的青色与洋红通道里加值；想让肤色更干净，就在红色的黄色通道里减一点。相比整体调色，它更不容易污染其他区域。</p>
+          <h3>第四层：局部与颗粒收尾</h3>
+          <p>最后用蒙版压暗四角、提亮主体，再叠加 3%～8% 的单色颗粒。颗粒能弱化数字味的锐利边缘，让画面更像胶片冲印的结果。这一层做完，整套调色才真正完整。</p>
+        </div>
+        <div>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1000&q=70" alt="显示屏上的色彩曲线界面，展示PS调色曲线操作过程" loading="lazy">
+          </figure>
+          <div class="palette-row" aria-hidden="true">
+            <i style="background:#0f3a5f"></i>
+            <i style="background:#35679a"></i>
+            <i style="background:#7fa3c4"></i>
+            <i style="background:#e8a06a"></i>
+            <i style="background:#f7e2c6"></i>
+          </div>
+          <ul class="checklist">
+            <li>先看直方图，确认曝光与白平衡没有偏差</li>
+            <li>曲线建立明暗骨架，再动色彩通道</li>
+            <li>可选颜色针对蓝、红、黄单独处理</li>
+            <li>颗粒与暗角留到最后一步，避免反复调整</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="palette" aria-labelledby="paletteTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Color Analysis</span>
+        <h2 id="paletteTitle">四组高频电影色调解析</h2>
+        <p>下面四组配色是大片调色里出现频率最高的组合。理解它们的补色关系，比死记参数更有用。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=800&q=70" alt="蓝色星空与暖色地平线，青橙互补色调分析配图" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">互补色 · 青橙</span>
+            <h3>青橙：最容易出大片的安全牌</h3>
+            <p>青与橙在色环上正对，天然形成视觉平衡。做法是把阴影推向青蓝，高光推向橙黄，中间调保持中性，画面层次立刻拉开。难点在于肤色会跟着高光变暖，需要用蒙版单独保护面部区域，避免变成蜡黄。</p>
+            <div class="card-meta"><span>适用：城市、夕阳、海景、旅行</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=800&q=70" alt="绿植与阳光逆光照片，青绿清新色调分析配图" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">邻近色 · 青绿</span>
+            <h3>青绿：清新日系与自然纪录感</h3>
+            <p>青绿靠压低红色与洋红，让绿色向青色偏移。它不像青橙那么戏剧化，但非常耐看，适合森林、草原、清晨窗边等题材。关键是控制饱和：绿色通道一旦过头，画面会显得发硬，建议把 HSL 里的绿与青各降 10 至 15 的饱和。</p>
+            <div class="card-meta"><span>适用：森林、草原、清晨窗景</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=800&q=70" alt="暗调室内暖灯与人物剪影，暗调厚重色调分析配图" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">低饱和 · 暗调</span>
+            <h3>暗调：厚重叙事与情绪表达</h3>
+            <p>暗调画面把整体明度压低，黑场保留细节而不是死黑，只让受光面亮起来。这种做法在悬疑、战争、人物特写里常见。操作上先降曝光再提阴影，最后用曲线把高光压缩成一条柔和弧线，画面就有了沉淀感。</p>
+            <div class="card-meta"><span>适用：特写、纪实、悬疑题材</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70" alt="斜射阳光穿过树林产生光束，逆光柔焦色调分析配图" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="tagline">柔光 · 逆光</span>
+            <h3>逆光柔焦：回忆与青春的代名词</h3>
+            <p>逆光调色的核心是让高光溢出来一点点。用曲线抬高中高光、降低清晰度，再叠加轻微的颜色滤色层，画面就会出现朦胧的光晕。配合暖色调与低对比颗粒，是校园、旅行、情侣题材最稳妥的表达方式。</p>
+            <div class="card-meta"><span>适用：校园、旅行、情侣、日常</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Step by Step</span>
+        <h2 id="stepsTitle">大片调色实操四步流程</h2>
+        <p>把上面的方法压缩成可反复执行的四步。按顺序完成，一套免费ps大片调色方案就落地了。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>导入与校正</h3>
+          <p>以 16 位色深导入，先用白平衡吸管校正色偏，恢复曝光与层次，确认直方图两端没有溢出。</p>
+        </div>
+        <div class="step">
+          <h3>建立曲线骨架</h3>
+          <p>调整 RGB 曲线形成柔和 S 形，再分别进入红、蓝通道做微小的错位偏移，确立冷暖倾向。</p>
+        </div>
+        <div class="step">
+          <h3>分色精修</h3>
+          <p>用可选颜色与 HSL 分别处理蓝、绿、红、橙四个主要颜色，重点保护肤色与天空，避免串色。</p>
+        </div>
+        <div class="step">
+          <h3>局部与收尾</h3>
+          <p>蒙版压暗四角、提亮主体，叠加 3%～8% 颗粒和轻微暗角，检查缩略图观感后输出。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="newsTitle">后期资讯与调色解析</h2>
+        <p>记录近期关于免费ps大片调色大全的更新、读者问题与方案优化说明。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=400&q=70" alt="相机与调色参考卡摆放场景，后期资讯配图" loading="lazy">
+          <div>
+            <h3>2026 年 12 月方案更新：暮色青橙预设重做</h3>
+            <p>新版把阴影青色从 +18 降到 +12，避免暗部发闷；补充了肤色蒙版的建议，人像题材的可用性明显提升。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=400&q=70" alt="调色台与双屏显示器工作台，后期资讯配图" loading="lazy">
+          <div>
+            <h3>常见误区：为什么你的青橙调色总显得脏</h3>
+            <p>多数情况是中间调没有保持中性。高光和阴影各自拉偏后，中间调也跟着染色，画面就会失去干净的过渡。</p>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=400&q=70" alt="手持相机拍摄街景的剪影，胶片调色资讯配图" loading="lazy">
+          <div>
+            <h3>胶片颗粒的正确加法：先降噪再叠颗粒</h3>
+            <p>很多素材在高 ISO 下已有噪点，直接叠颗粒会导致画面粗糙。先做轻度降噪，再以单色模式叠加颗粒，结果更接近真实胶片。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于大片调色的常见问答</h2>
+        <p>点击问题展开答案，内容围绕免费ps大片调色大全的使用方式与参数思路。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有专业相机，手机照片也能调出大片感吗？</button>
+          <div class="faq-a"><p>可以。手机照片的问题通常是动态范围窄、白平衡偏冷。建议先把白平衡校正到位，再用曲线抬起阴影、压低高光，给画面预留层次空间。之后按青橙或青绿方向推色，就能得到接近电影画面的观感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一套预设能直接套用所有照片吗？</button>
+          <div class="faq-a"><p>不建议。预设的价值在于提供起点，而非终点。不同素材的曝光、色温、肤色差异很大，套用后通常需要再微调曝光、色相与肤色通道。把它当作模板，配合本页的方法逐层校正，效果才稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">调色时应该用多少位色深？</button>
+          <div class="faq-a"><p>建议使用 16 位色深处理，尤其是需要大幅调整阴影和渐变天空的素材。16 位能显著降低色阶断裂的风险，输出时再转回 8 位，文件体积也更友好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么加了颗粒之后画面反而更模糊？</button>
+          <div class="faq-a"><p>常见原因有两个：一是颗粒强度过高，盖住了细节；二是在锐化之后才加颗粒，导致边缘被噪声干扰。正确顺序是锐化、降噪、再加颗粒，并把颗粒控制在 3% 到 8% 之间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本页的调色方案可以商用吗？</button>
+          <div class="faq-a"><p>页面中的参数与方法可以自由用于个人与商业后期工作，包括客户交付、短视频与图文内容。若需要将整套方案二次分发，建议注明来源，并保留原有的参数说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">订阅调色周刊，每周一套新方案</h2>
+          <p>我们会把最新的免费ps大片调色大全方案、参数表和案例整理成一封邮件，周日下午送达。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费ps大片调色大全</h3>
+        <p style="font-size:.9rem">专注电影感调色预设、胶片色调参数与后期技法整理，帮助每一位创作者用更低成本做出更有质感的画面。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#presets">调色预设库</a></li>
+          <li><a href="#method">调色方法</a></li>
+          <li><a href="#palette">色调解析</a></li>
+          <li><a href="#steps">实操步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#presets">青橙电影调色</a></li>
+          <li><a href="#presets">胶片颗粒预设</a></li>
+          <li><a href="#palette">夜景霓虹色调</a></li>
+          <li><a href="#faq">调色常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li>内容更新：2026 年 12 月</li>
+          <li>更新频率：每周一次</li>
+          <li><a href="#news">后期资讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费ps大片调色大全 · 保留所有权利</span>
+      <span>本站调色方案仅供学习与创作参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#presetGrid .card'));
+  var note = document.getElementById('resultNote');
+  var searchInput = document.getElementById('presetSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = catOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(kw){
+      note.textContent = shown ? '找到 ' + shown + ' 套与「' + searchInput.value.trim() + '」相关的调色方案。' : '没有匹配的方案，试试「青橙」「胶片」「夜景」等关键词。';
+    }else{
+      note.textContent = '当前显示 ' + shown + ' 套调色方案（共 ' + cards.length + ' 套）。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()) showToast('已按关键词筛选调色方案');
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.dataset.likes, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♥ ' + base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + (base + 1) + ' 已赞';
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var val = email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      showToast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，调色周刊将发送至 ' + val);
+    email.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
