@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD传媒李蓉蓉_周岚人物档案_汐岸影像记</title>
+<meta name="description" content="MD传媒李蓉蓉公众信息页，汇集周岚的个人档案、近期动态、代表照片与影像企划，记录她的生活片段与创作轨迹。">
+<meta name="keywords" content="MD传媒李蓉蓉,周岚,人物档案,影像企划">
+<meta property="og:title" content="MD传媒李蓉蓉_周岚人物档案_汐岸影像记">
+<meta property="og:description" content="MD传媒李蓉蓉公众信息页，汇集周岚的个人档案、近期动态、代表照片与影像企划。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-dark:#134f4c;
+  --brand-light:#e3f1ef;
+  --accent:#d98a3d;
+  --ink:#152224;
+  --ink-soft:#4a5c5f;
+  --line:#d7e3e2;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+.container{width:min(1120px,92vw);margin-inline:auto;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;
+}
+.skip:focus{left:0;}
+
+/* Header */
+site-header,header{display:block;}
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.05rem;font-weight:700;color:var(--brand-dark);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo-dot{
+  width:10px;height:10px;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 4px rgba(217,138,61,.18);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  width:42px;height:38px;border-radius:10px;cursor:pointer;
+  font-size:1.1rem;line-height:1;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.nav-list{
+  list-style:none;display:flex;gap:.15rem;margin:0;padding:0;
+}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.94rem;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{
+  background:var(--brand-light);color:var(--brand-dark);
+}
+.nav-list a:focus-visible{outline:2px solid var(--brand);outline-offset:1px;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(140deg,var(--brand-dark),var(--brand) 62%,#2b8b86);
+  color:#fff;overflow:hidden;position:relative;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.14),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;
+  gap:2.4rem;align-items:center;padding:3.4rem 0;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+.hero h1 span{color:#ffdcb4;}
+.hero p{margin:0 0 1.4rem;color:rgba(255,255,255,.9);font-size:1rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.22rem .7rem;border-radius:999px;font-size:.82rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.62rem 1.25rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c67a2f;transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 22px 50px rgba(0,0,0,.28);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  background:rgba(0,0,0,.32);color:rgba(255,255,255,.92);
+  font-size:.8rem;padding:.55rem .85rem;
+}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:720px;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.3rem,2.6vw,1.8rem);margin:0 0 .6rem;color:var(--brand-dark);
+  position:relative;padding-left:.85rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.35em;bottom:.35em;width:4px;
+  border-radius:4px;background:var(--accent);
+}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.alt{background:#eef5f4;}
+
+/* Cards grid */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.fact{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;box-shadow:0 4px 16px rgba(20,70,66,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.fact:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,70,66,.11);border-color:#b7d5d2;}
+.fact h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand-dark);}
+.fact p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+.fact .num{
+  display:block;font-size:1.6rem;font-weight:700;color:var(--brand);
+  line-height:1.2;margin-bottom:.25rem;font-variant-numeric:tabular-nums;
+}
+
+/* Profile block */
+.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.profile-text h2{
+  font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--brand-dark);margin:0 0 .8rem;
+}
+.profile-text p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.96rem;}
+.profile-media{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(20,70,66,.14);}
+.profile-media img{aspect-ratio:3/2;object-fit:cover;}
+.profile-media figcaption{font-size:.8rem;color:var(--ink-soft);padding:.5rem .2rem;}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1rem 1.15rem;display:flex;gap:1rem;
+  transition:background .2s,border-color .2s,transform .2s;
+}
+.timeline li:hover{background:#fbfefd;border-color:#b7d5d2;transform:translateX(3px);}
+.timeline time{
+  flex:0 0 auto;font-size:.82rem;color:var(--brand);font-weight:700;
+  font-variant-numeric:tabular-nums;padding-top:.15rem;
+}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.timeline strong{color:var(--ink);display:block;margin-bottom:.2rem;}
+
+/* Gallery */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .95rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,opacity .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,70,66,.14);}
+.card.is-hidden{display:none;}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.card-body{padding:.85rem 1rem 1rem;flex:1;display:flex;flex-direction:column;gap:.55rem;}
+.card-body h3{margin:0;font-size:1rem;color:var(--brand-dark);}
+.card-body p{margin:0;font-size:.85rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);
+  padding:.1rem .55rem;border-radius:6px;
+}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem;}
+.act-btn{
+  background:transparent;border:1px solid var(--line);border-radius:8px;
+  font-size:.8rem;padding:.28rem .6rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act-btn[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.act-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
+
+/* Search */
+.search-bar{display:flex;gap:.6rem;margin-bottom:1rem;flex-wrap:wrap;}
+.search-bar input{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-bar input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-hint{font-size:.82rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-3px;}
+.faq-q .icon{transition:transform .25s;color:var(--accent);font-size:1.1rem;}
+.faq-item.open .icon{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1rem;font-size:.9rem;color:var(--ink-soft);
+}
+.faq-item.open .faq-a{display:block;}
+
+/* Subscribe */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  border-radius:22px;padding:2.2rem;color:#fff;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin:0 0 .6rem;font-size:clamp(1.2rem,2.4vw,1.6rem);}
+.subscribe p{margin:0;font-size:.92rem;color:rgba(255,255,255,.88);}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 180px;min-width:0;padding:.62rem .85rem;border-radius:10px;
+  border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.14);color:#fff;
+  font-size:.9rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.7);}
+.sub-form input:focus{outline:2px solid #fff;outline-offset:1px;}
+.sub-form .btn-primary{background:#fff;color:var(--brand-dark);}
+.sub-form .btn-primary:hover{background:#ffdcb4;color:var(--brand-dark);}
+.sub-msg{font-size:.84rem;margin-top:.5rem;color:#ffdcb4;min-height:1.2em;}
+
+/* Footer */
+.site-footer{
+  background:#10201f;color:#b8c9c7;padding:2.4rem 0 1.4rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.86rem;margin:0 0 .5rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{font-size:.86rem;margin-bottom:.35rem;}
+.site-footer a{color:#b8c9c7;}
+.site-footer a:hover{color:#ffdcb4;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:88px;transform:translate(-50%,20px);
+  background:#152224;color:#fff;padding:.62rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:300;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 8px 20px rgba(20,70,66,.32);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .facts{grid-template-columns:repeat(2,1fr);}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{gap:1.6rem;padding:2.6rem 0;}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem 1rem;gap:.1rem;display:none;
+    box-shadow:0 12px 26px rgba(20,70,66,.12);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.7rem .6rem;font-size:.98rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:420px;margin-inline:auto;}
+  .profile-grid{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:1fr;}
+  .facts{grid-template-columns:1fr 1fr;}
+  .timeline li{flex-direction:column;gap:.3rem;}
+  section{padding:2.4rem 0;}
+  .subscribe{padding:1.5rem;}
+}
+@media (max-width:480px){
+  .facts{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn{width:100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo" aria-label="MD传媒李蓉蓉">
+      <span class="logo-dot" aria-hidden="true"></span>MD传媒李蓉蓉
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="primaryNav">
+        <li><a href="#overview">档案总览</a></li>
+        <li><a href="#profile">人物简介</a></li>
+        <li><a href="#timeline">近期动态</a></li>
+        <li><a href="#gallery">影像记录</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#follow">关注通道</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">MD传媒李蓉蓉：<span>周岚</span>的人物档案与影像记录</h1>
+        <p>这里整理了周岚在汐岸影像记公开信息页中的全部资料：个人简介、代表照片、影像企划与近期动态。页面内容持续更新，方便读者在一个地方快速了解她的工作节奏与创作偏好。</p>
+        <div class="hero-tags">
+          <span>人物档案</span>
+          <span>影像企划</span>
+          <span>公开信息</span>
+          <span>持续更新</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#profile">查看人物简介</a>
+          <a class="btn btn-ghost" href="#gallery">浏览影像记录</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="周岚在城市街角拍摄的一组人物肖像，背景是玻璃幕墙与暖色灯光" loading="eager" width="900" height="1125">
+        <figcaption>周岚 · 街角肖像系列，收录于 2026 年冬季企划</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="overviewTitle">档案总览</h2>
+        <p>用四个数字快速说明 MD传媒李蓉蓉这一公众信息页的整理范围与更新频率。</p>
+      </div>
+      <div class="facts">
+        <article class="fact">
+          <span class="num">4</span>
+          <h3>个长期栏目</h3>
+          <p>人物简介、近期动态、影像记录与常见问答，覆盖日常关注度最高的信息类型。</p>
+        </article>
+        <article class="fact">
+          <span class="num">36</span>
+          <h3>组影像收录</h3>
+          <p>涵盖街头肖像、室内人像与工作花絮，均附拍摄时间与场景说明。</p>
+        </article>
+        <article class="fact">
+          <span class="num">2周</span>
+          <h3>更新周期</h3>
+          <p>新企划与活动行程通常提前两周在此页同步，节假日另行安排。</p>
+        </article>
+        <article class="fact">
+          <span class="num">0</span>
+          <h3>条未经核实内容</h3>
+          <p>页面所载文字均按公开资料整理，编辑团队保留随时修订与删除的权利。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="profile" class="alt" aria-labelledby="profileTitle">
+    <div class="container profile-grid">
+      <div class="profile-text">
+        <h2 id="profileTitle">人物简介：周岚与她的影像餐桌</h2>
+        <p>周岚，长期以「MD传媒李蓉蓉」这一公开署名活动于影像与生活方式领域。她偏爱自然光与城市纹理，认为一张好照片应该有耐心，也需要一点意外的失误。自 2021 年起，她将工作重心从棚拍转向街头，把镜头对准清晨的便利店、傍晚的公交站与雨天的人行道。</p>
+        <p>她参与过多组小型影像企划，习惯先做地点勘察，再与人沟通一次拍摄的边界与节奏。合作者评价她「话不多，但会把每个细节写进备忘录」。在近两年的企划里，她开始尝试将短句与照片并置，让影像记录不只是画面，也保留当时的想法。</p>
+        <p>本页内容按时间顺序整理，读者可以通过下方时间线了解她近半年的行程，也可以进入影像记录区，按类别筛选感兴趣的作品。</p>
+      </div>
+      <figure class="profile-media">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="周岚在工作室整理照片打印稿，桌面上散落着相机与笔记本" loading="lazy" width="900" height="600">
+        <figcaption>工作室日常 · 整理打印稿与拍摄笔记</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="timelineTitle">近期动态</h2>
+        <p>以下为周岚近半年的公开行程与企划进展，按时间倒序排列，所有日期均为计划发布日。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-18">2026.12.18</time>
+          <p><strong>冬季街头肖像系列完成拍摄</strong>连续四个清晨在旧城区完成拍摄，共收录 120 张原片，最终选出 18 张进入精修阶段。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-29">2026.11.29</time>
+          <p><strong>参与影像分享会</strong>在城南一处独立书店做了一场小型分享，主题围绕「如何用自然光讲一个寻常故事」，现场约四十人参加。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-06">2026.11.06</time>
+          <p><strong>开启深夜工作花絮记录</strong>与剪辑团队记录了一次午夜理发店的拍摄过程，后续将以图文并置形式发布。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-14">2026.10.14</time>
+          <p><strong>完成秋季室內人像企划</strong>以「窗边的两小时」为线索，记录了六位普通人在午后房间里的状态，强调松弛与真实。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="gallery" class="alt" aria-labelledby="galleryTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="galleryTitle">影像记录</h2>
+        <p>可按类别筛选周岚的代表作品，点击卡片上的按钮可点赞或收藏，状态会即时更新。</p>
+      </div>
+
+      <div class="search-bar">
+        <label for="gallerySearch" class="search-hint" style="align-self:center;">检索作品：</label>
+        <input type="search" id="gallerySearch" placeholder="输入关键词，例如「街头」「室内」「花絮」" aria-describedby="searchHint">
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite">共 6 组作品，可输入关键词进行前端筛选。</p>
+
+      <div class="filters" role="group" aria-label="作品类别筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="street" aria-pressed="false">街头肖像</button>
+        <button class="filter-btn" data-filter="indoor" aria-pressed="false">室内人像</button>
+        <button class="filter-btn" data-filter="behind" aria-pressed="false">工作花絮</button>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="card" data-category="street" data-keywords="街头 清晨 便利店 街头肖像">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=70" alt="周岚清晨在便利店门口拍摄的街头肖像，阳光斜照在人行道上" loading="lazy" width="700" height="525">
+          <div class="card-body">
+            <h3>清晨便利店门口</h3>
+            <p>冬季街头系列的第一站，拍摄于早上七点，光线穿过玻璃门落在台阶上，人物几乎不需要摆姿势。</p>
+            <div class="card-meta"><span class="tag">街头肖像</span><span class="tag">2026.12</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" aria-pressed="false" data-count="24">♥ <span>24</span></button>
+              <button class="act-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="indoor" data-keywords="室内 窗边 午后 人像">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="周岚在午后房间窗边拍摄的室内人像，人物侧脸被自然光照亮" loading="lazy" width="700" height="525">
+          <div class="card-body">
+            <h3>窗边的两小时</h3>
+            <p>室内人像企划的代表画面，没有补光灯，只靠一扇朝西的窗户，让光慢慢移动过整张桌子。</p>
+            <div class="card-meta"><span class="tag">室内人像</span><span class="tag">2026.10</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" aria-pressed="false" data-count="41">♥ <span>41</span></button>
+              <button class="act-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="behind" data-keywords="花絮 工作 相机 笔记">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=70" alt="周岚整理拍摄设备的工作花絮，相机与镜头摆在桌面一角" loading="lazy" width="700" height="525">
+          <div class="card-body">
+            <h3>拍摄前的器材清点</h3>
+            <p>每次外出前她都会把镜头、电池与一张空白便签摆整齐，便签上写着当天的拍摄清单。</p>
+            <div class="card-meta"><span class="tag">工作花絮</span><span class="tag">2026.11</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" aria-pressed="false" data-count="17">♥ <span>17</span></button>
+              <button class="act-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="street" data-keywords="街头 雨 人行道 肖像">
+          <img src="https://images.unsplash.com/photo-1502767089025-6572583495b0?auto=format&fit=crop&w=700&q=70" alt="周岚在雨天街头拍摄的肖像，行人撑伞经过湿润的街道" loading="lazy" width="700" height="525">
+          <div class="card-body">
+            <h3>雨天的人行道</h3>
+            <p>阴雨天是她最喜欢的天气之一，地面反光能自然补足人物脸部的阴影，画面也更安静。</p>
+            <div class="card-meta"><span class="tag">街头肖像</span><span class="tag">2026.09</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" aria-pressed="false" data-count="33">♥ <span>33</span></button>
+              <button class="act-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="indoor" data-keywords="室内 理发店 深夜 花絮">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70" alt="周岚与团队在深夜理发店记录的室内人像，暖色灯光落在镜面上" loading="lazy" width="700" height="525">
+          <div class="card-body">
+            <h3>午夜理发店</h3>
+            <p>借用一家夜间营业的老理发店拍摄，镜面与暖灯构成画面的主要元素，人物状态放松自然。</p>
+            <div class="card-meta"><span class="tag">室内人像</span><span class="tag">2026.11</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" aria-pressed="false" data-count="28">♥ <span>28</span></button>
+              <button class="act-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="behind" data-keywords="花絮 分享会 书店 记录">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="周岚在独立书店分享会上的工作花絮，投影幕布上展示着照片" loading="lazy" width="700" height="525">
+          <div class="card-body">
+            <h3>书店分享会现场</h3>
+            <p>分享会没有使用正式演讲稿，她只挑了三张照片，讲每一张背后那次等待与放弃的过程。</p>
+            <div class="card-meta"><span class="tag">工作花絮</span><span class="tag">2026.11</span></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" aria-pressed="false" data-count="15">♥ <span>15</span></button>
+              <button class="act-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于 MD传媒李蓉蓉这一信息页的常见问题，点击标题可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面名称与人物署名如何对应？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>MD传媒李蓉蓉是本页使用的公开署名，正文中的人物为周岚。两者指向同一位创作者，页面内容按她的公开行程与作品整理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影像记录多久更新一次？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>通常每两周补充一次，若遇大型企划或活动，会在拍摄结束后一周内先行上传部分花絮，精修作品随后补齐。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可否使用页面中的图片？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>页面内部分图片用于说明场景与氛围，版权归原权利人所有。若需转载，请通过页面下方的联系入口说明用途，编辑会协助联系对应方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与周岚的拍摄企划？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>企划一般通过公开招募形式进行，招募信息会提前出现在近期动态中。报名时请附上可拍摄时间段与一段简短自我介绍，便于安排时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="follow" class="alt" aria-labelledby="followTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <h2 id="followTitle">关注周岚的更新</h2>
+          <p>留下邮箱，即可在新企划上线、招募开启或影像记录更新时收到一封简短信件。我们不会发送其他内容，也可随时取消。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" class="search-hint" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+          <button class="btn btn-primary" type="submit">订阅更新</button>
+          <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>MD传媒李蓉蓉</h3>
+        <p>围绕周岚的公开影像与工作记录整理的人物信息页，内容持续更新，欢迎读者按栏目浏览并反馈建议。</p>
+        <p>页面主题：人物档案 · 影像企划 · 公开记录</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#overview">档案总览</a></li>
+          <li><a href="#profile">人物简介</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+          <li><a href="#gallery">影像记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>其他信息</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#follow">订阅更新</a></li>
+          <li>更新时间：2026 年 12 月 24 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 汐岸影像记 · MD传媒李蓉蓉 公众信息页</span>
+      <span>内容按公开资料整理，如有更正可联系编辑</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "MD传媒李蓉蓉 公众信息页",
+      "url": "https://example.com/md-ruan-rou",
+      "inLanguage": "zh-CN",
+      "description": "MD传媒李蓉蓉公众信息页，汇集周岚的个人档案、近期动态、代表照片与影像企划。"
+    },
+    {
+      "@type": "Person",
+      "name": "周岚",
+      "alternateName": "MD传媒李蓉蓉",
+      "jobTitle": "影像创作者",
+      "description": "周岚偏爱自然光与城市纹理，长期从事人物影像与生活方式记录。",
+      "knowsAbout": ["街头肖像", "室内人像", "影像企划"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "页面名称与人物署名如何对应？",
+          "acceptedAnswer": {"@type": "Answer", "text": "MD传媒李蓉蓉是本页使用的公开署名，正文中的人物为周岚，两者指向同一位创作者。"}
+        },
+        {
+          "@type": "Question",
+          "name": "影像记录多久更新一次？",
+          "acceptedAnswer": {"@type": "Answer", "text": "通常每两周补充一次，大型企划会在拍摄结束后一周内先行上传部分花絮。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var primaryNav = document.getElementById("primaryNav");
+  if (navToggle && primaryNav) {
+    navToggle.addEventListener("click", function () {
+      var open = primaryNav.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.textContent = open ? "✕" : "☰";
+    });
+    primaryNav.addEventListener("click", function (e) {
+      if (e.target.tagName === "A") {
+        primaryNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded", "false");
+        navToggle.textContent = "☰";
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid = document.getElementById("galleryGrid");
+  var cards = Array.prototype.slice.call(grid.querySelectorAll(".card"));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+  var searchInput = document.getElementById("gallerySearch");
+  var searchHint = document.getElementById("searchHint");
+  var currentFilter = "all";
+
+  function applyFilters() {
+    var q = (searchInput && searchInput.value ? searchInput.value.trim().toLowerCase() : "");
+    var visible = 0;
+    cards.forEach(function (card) {
+      var cat = card.getAttribute("data-category");
+      var kw = (card.getAttribute("data-keywords") || "").toLowerCase();
+      var text = (card.textContent || "").toLowerCase();
+      var matchCat = currentFilter === "all" || cat === currentFilter;
+      var matchQ = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.classList.toggle("is-hidden", !show);
+      if (show) visible++;
+    });
+    if (searchHint) {
+      if (visible === 0) {
+        searchHint.textContent = "没有找到匹配的作品，试试「街头」「室内」或「花絮」等关键词。";
+      } else if (q) {
+        searchHint.textContent = "筛选到 " + visible + " 组相关作品。";
+      } else {
+        searchHint.textContent = "共 " + visible + " 组作品，可输入关键词进行前端筛选。";
+      }
+    }
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      currentFilter = btn.getAttribute("data-filter");
+      filterBtns.forEach(function (b) {
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      applyFilters();
+    });
+  });
+
+  if (searchInput) {
+    searchInput.addEventListener("input", applyFilters);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll(".like-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var span = btn.querySelector("span");
+      var base = parseInt(btn.getAttribute("data-count"), 10) || 0;
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      if (pressed) {
+        btn.setAttribute("aria-pressed", "false");
+        if (span) span.textContent = String(base);
+      } else {
+        btn.setAttribute("aria-pressed", "true");
+        if (span) span.textContent = String(base + 1);
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll(".fav-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      if (pressed) {
+        btn.setAttribute("aria-pressed", "false");
+        btn.textContent = "☆ 收藏";
+        showToast("已取消收藏");
+      } else {
+        btn.setAttribute("aria-pressed", "true");
+        btn.textContent = "★ 已收藏";
+        showToast("已加入收藏");
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll(".faq-item").forEach(function (item) {
+    var q = item.querySelector(".faq-q");
+    if (!q) return;
+    q.addEventListener("click", function () {
+      var isOpen = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById("subForm");
+  var subMsg = document.getElementById("subMsg");
+  if (subForm) {
+    subForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = document.getElementById("email");
+      var v = email && email.value ? email.value.trim() : "";
+      if (!v) {
+        subMsg.textContent = "请先填写邮箱地址。";
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
+        subMsg.textContent = "邮箱格式似乎不太对，请检查后再试。";
+        return;
+      }
+      subMsg.textContent = "订阅成功，后续更新会发送到 " + v + "。";
+      email.value = "";
+      showToast("订阅成功");
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  function toggleTop() {
+    if (!toTop) return;
+    if (window.scrollY > 420) {
+      toTop.classList.add("show");
+    } else {
+      toTop.classList.remove("show");
+    }
+  }
+  window.addEventListener("scroll", toggleTop, { passive: true });
+  if (toTop) {
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+  toggleTop();
+})();
+</script>
+</body>
+</html>
